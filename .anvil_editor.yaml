@@ -2,7 +2,6 @@ unique_ids:
   assets:
     theme.css: MTSNENXZSYNJ6XLW4M6MFWFDKIDONWG5
   forms: {}
-  modules:
-    Layouts: 4CGBXX3GZ7SMH7X2MXQL4RMSPCO34TWW
+  modules: {}
   scripts: {}
   server_modules: {}
