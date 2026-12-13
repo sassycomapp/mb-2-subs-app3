@@ -1,8 +1,7 @@
 unique_ids:
   assets:
     theme.css: MTSNENXZSYNJ6XLW4M6MFWFDKIDONWG5
-  forms:
-    Layouts.BaseLayout: WIFH45G55Q4YY5BH525BP7G7IMPBAY4N
+  forms: {}
   modules:
     Layouts: 4CGBXX3GZ7SMH7X2MXQL4RMSPCO34TWW
   scripts: {}
